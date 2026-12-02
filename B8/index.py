@@ -179,8 +179,26 @@
 
 
 
-#set stores multiple item in single variable, it's un-ordered, it's unindexd,it doesnt allow duplicate value, sometimes its mutable and sometimes it's not
-st = {'wasiq','Hanan',32,90}
-st.add('Khan')
-st.remove('wasiq')
-print(st)
+# #set stores multiple item in single variable, it's un-ordered, it's unindexd,it doesnt allow duplicate value, sometimes its mutable and sometimes it's not
+# st = {'wasiq','Hanan',32,90}
+# st.add('Khan')
+# st.remove('wasiq')
+# print(st)
+
+
+
+
+#dictionary stores multiple item in single variable, it stores data in key-value pairs
+#it only allow value duplication, but not key
+
+dt ={
+    "name":'wasiq',
+    "roll-no":21,
+    'adress':190001,
+    'pin-code':190001,
+    "roll-no": 24
+}
+dt['name']='sahil' #here we update
+dt['class'] = '10th' #here we add
+del dt['roll-no'] #here we delte
+print(dt)
