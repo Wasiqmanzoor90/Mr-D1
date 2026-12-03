@@ -191,14 +191,45 @@
 #dictionary stores multiple item in single variable, it stores data in key-value pairs
 #it only allow value duplication, but not key
 
-dt ={
-    "name":'wasiq',
-    "roll-no":21,
-    'adress':190001,
-    'pin-code':190001,
-    "roll-no": 24
-}
-dt['name']='sahil' #here we update
-dt['class'] = '10th' #here we add
-del dt['roll-no'] #here we delte
-print(dt)
+# dt ={
+#     "name":'wasiq',
+#     "roll-no":21,
+#     'adress':190001,
+#     'pin-code':190001,
+#     "roll-no": 24
+# }
+# dt['name']='sahil' #here we update
+# dt['class'] = '10th' #here we add
+# del dt['roll-no'] #here we delte
+# print(dt)
+
+
+
+# print(lt[2:10])
+# print(lt[1:])
+# print(lt[:9])
+# print(lt[-2])
+# # print(lt[:-1])
+
+# print(lt[::-1])
+
+# print(lt[0:10:2])
+
+# print(lt[:-1])
+
+# print(lt[::-2])
+
+
+# print(lt[2:3])
+
+# print(lt[::-2])
+
+
+
+lt =['wasiq','umair','abdul',12,90.87,True,'wasiq',23,'Khan','Gazal']
+# print(lt[0:10:3])
+# print(lt[-2])
+# print(lt[::2])
+# print(lt[1:])
+# print(lt[:-1])
+print(lt[::-2])
