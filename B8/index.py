@@ -226,10 +226,26 @@
 
 
 
-lt =['wasiq','umair','abdul',12,90.87,True,'wasiq',23,'Khan','Gazal']
-# print(lt[0:10:3])
-# print(lt[-2])
-# print(lt[::2])
-# print(lt[1:])
-# print(lt[:-1])
-print(lt[::-2])
+# lt =['wasiq','umair','abdul',12,90.87,True,'wasiq',23,'Khan','Gazal']
+# # print(lt[0:10:3])
+# # print(lt[-2])
+# # print(lt[::2])
+# # print(lt[1:])
+# # print(lt[:-1])
+# print(lt[::-2])
+
+
+
+lt = [['wasiq',12,56,90],[True,'Khan',12,90]]
+# lt.append('Sahil')
+# lt[1].insert(2,'Mosin')
+# lt[0].append('Umair')
+# print(lt)
+# print(lt[1][1])
+lt[0][0]='hasik'
+lt.append('Mosin')
+lt[0].append('Musaib')
+lt[1].insert(0,'Sheikh')
+lt[0].remove('hasik')
+lt[1].pop(2)
+print(lt)
