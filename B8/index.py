@@ -236,16 +236,53 @@
 
 
 
-lt = [['wasiq',12,56,90],[True,'Khan',12,90]]
-# lt.append('Sahil')
-# lt[1].insert(2,'Mosin')
-# lt[0].append('Umair')
+# lt = [['wasiq',12,56,90],[True,'Khan',12,90]]
+# # lt.append('Sahil')
+# # lt[1].insert(2,'Mosin')
+# # lt[0].append('Umair')
+# # print(lt)
+# # print(lt[1][1])
+# lt[0][0]='hasik'
+# lt.append('Mosin')
+# lt[0].append('Musaib')
+# lt[1].insert(0,'Sheikh')
+# lt[0].remove('hasik')
+# lt[1].pop(2)
 # print(lt)
-# print(lt[1][1])
-lt[0][0]='hasik'
-lt.append('Mosin')
-lt[0].append('Musaib')
-lt[1].insert(0,'Sheikh')
-lt[0].remove('hasik')
-lt[1].pop(2)
-print(lt)
+
+
+
+
+# lt=['wasiq',34,90,True,'Gazala','Abdul']
+# lt[0]='hasik'
+# lt.append('saba') #by value
+# lt.insert(0,'ikhlas') #by index
+# lt.remove('hasik')
+# lt.pop(1)
+# print(lt)
+
+#tuple stores multiple item in single variable, it's ordered, it's indexed, it's im mutable
+# tp = ('wasiq',34,90,True,'Gazala','Abdul')
+# tp[0]='musaib'
+# print(tp[0])
+
+
+#set stores multiple item into single variable, it's un orderd, it's un indexed, it doesnt allow duplicate value
+# st = {'wasiq',34,90,True,'Gazala','Abdul','wasiq'}
+# st.add('hanan')
+# st.remove('wasiq')
+# print(st)
+
+
+dt={
+    
+    "name":"wasiq",
+    "roll-no":21,
+    "pin-code":190001,
+    "fname":'wasiq'
+}
+
+dt['name']='basim'
+dt['Age'] = 19
+del dt['fname']
+print(dt)
