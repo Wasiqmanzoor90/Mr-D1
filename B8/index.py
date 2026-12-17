@@ -274,15 +274,101 @@
 # print(st)
 
 
-dt={
+# dt={
     
-    "name":"wasiq",
-    "roll-no":21,
-    "pin-code":190001,
-    "fname":'wasiq'
+#     "name":"wasiq",
+#     "roll-no":21,
+#     "pin-code":190001,
+#     "fname":'wasiq'
+# }
+
+# dt['name']='basim'
+# dt['Age'] = 19
+# del dt['fname']
+# print(dt)
+
+
+#slicing means when we get one particular item from one place to another
+# lt =['wasiq','Ubaid','Aina',12,45,True,'Khan']
+# # print(lt[1:5:2])
+# # print(lt[1:])
+# # print(lt[:2])
+# # print(lt[-2])
+# # print(lt[::3])
+
+
+# print(lt[::-1])
+
+# print(lt[::-2])
+
+# lt =[['wasiq',12,45,'abdul','khan'],[34,89,'zahid'] ]
+# lt[0][1] = 'Arif'
+# # lt[0].append('salaman')
+# lt[0].insert(0,'ubaid')
+# del lt[0][1]
+# print(lt)
+
+#slicing in nested list
+# lt =[['wasiq',12,45,'abdul','khan'],[34,89,'zahid'] ]
+# print(lt[0][::-1])
+
+
+# lt = [ [['wasiq','khan',32],[12,45,'ubaid']],  [['hanan','manan',56],['inam','Maryam',78]], [[45,True,'Ayat'],['Gazala','Tahir',12]] ]
+# print(lt[0][1][2])
+# print(lt[2][1][1])
+
+# print(lt[2][0][2])
+# print(lt[1][1][2])
+# print(lt[2][0][1])
+# print(lt[0][1][2])
+# print(lt[1][0][1])
+# print(lt[2][1][0])
+# print(lt[0][0][1])
+# print(lt[1][1][1])
+
+
+
+# lt = [[['Hamid','khan',12],[34,67,89]],[[True,'hello','ok'],['Wasiq','Khan',39]]]
+
+# lt[0][0][0]='majid'
+# lt[0][0].append('salman')
+# lt[0][0].insert(1,'Muneef')
+
+# # del lt[1]
+# # lt[0][0].pop(3)
+
+# lt[0][0].remove('khan')
+# print(lt)
+
+
+
+
+# dt={
+    
+#     'name':'wasiq',
+#     'Roll-no':9,
+#     "Adress":'SXR',
+#     'namee':'wasiq'
+# }
+
+# dt['Roll-no'] = 21 #updation
+# dt['pincode'] = 19001
+# del dt['Adress']
+# print(dt)
+
+'10'
+
+dt={
+    1:{"Name":'wasiq','Adress':"SXR",'pincode':190001},
+    2:{"Name":'Ubaid','Adress':"JMU"},
+    3:{"Name":'Hanan','Adress':"BLR"}
 }
 
-dt['name']='basim'
-dt['Age'] = 19
-del dt['fname']
+
+
+dt[1]={'name':"Umair",'Adress':'DEL','pincode':19321}
+dt[2]['Name'] = 'sakeena'
+dt[4]={'Name':'Salamn','Adress':"SHP"}
+del dt[1]
+del dt[2]['Name']
 print(dt)
