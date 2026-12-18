@@ -142,3 +142,40 @@
 # # a = a-3
 # a-=3
 # print(a)
+
+
+
+#Data-Type is a process which tells us which type of data a particulat variable holds
+#int -- it stores mumerical value
+#string -- it holds textual value it's denoted by quotes
+#float --- it holds decimal values
+#bool --- it holds true /false
+
+
+
+# a = 10
+# print(type(a))
+
+
+# name = 'wasiq'
+# print(type(name))
+
+
+# c = 10.90
+# print(type(c))
+
+
+
+# d = True
+# print(type(d))
+
+
+
+
+# a = "10"
+# print(type(a))
+
+
+
+xty = input('Enter your name:-')
+print(xty)
