@@ -356,19 +356,47 @@
 # del dt['Adress']
 # print(dt)
 
-'10'
+# '10'
+
+# dt={
+#     1:{"Name":'wasiq','Adress':"SXR",'pincode':190001},
+#     2:{"Name":'Ubaid','Adress':"JMU"},
+#     3:{"Name":'Hanan','Adress':"BLR"}
+# }
+
+
+
+# dt[1]={'name':"Umair",'Adress':'DEL','pincode':19321}
+# dt[2]['Name'] = 'sakeena'
+# dt[4]={'Name':'Salamn','Adress':"SHP"}
+# del dt[1]
+# del dt[2]['Name']
+# print(dt)
+
+
+# dt={
+#     1:{"Name":"Sahil",'Pin-code':190001},
+#     2:{"Name":"Umair",'Pin-code':190021},
+#     3:{"Name":"Musaib",'Pin-code':190221}
+# }
+
+# dt[1] = {"Name":"Khan","Pin-code":1902121}
+# dt[2]['Name'] = 'Amir'
+# dt[4]={'Name':"Saba",'Pin-code':193224}
+# del dt[1]['Pin-code']
+# print(dt)
+
+
+
 
 dt={
-    1:{"Name":'wasiq','Adress':"SXR",'pincode':190001},
-    2:{"Name":'Ubaid','Adress':"JMU"},
-    3:{"Name":'Hanan','Adress':"BLR"}
+    1:{"Name":{"firstname":"Wasiq","Lastname":'Manzoor'},"Adress":{"Localadress":"SXR","Pincode":190001}},
+    2:{"Name":{"firstname":"Musaib","Lastname":'zahoor'},"Adress":{"Localadress":"SXR","Pincode":190002}},
+    3:{"Name":{"firstname":"Sahil","Lastname":"Mushtaq"},"Adress":{"Localadress":"SXR","Pincode":190003}}
 }
 
 
+dt[1]['Name']['firstname']='hasik'
+dt[4]= {"Name":{"firstname":"Ahil","Lastname":"Mushtaq"},"Adress":{"Localadress":"SXR","Pincode":190003}}
 
-dt[1]={'name':"Umair",'Adress':'DEL','pincode':19321}
-dt[2]['Name'] = 'sakeena'
-dt[4]={'Name':'Salamn','Adress':"SHP"}
-del dt[1]
-del dt[2]['Name']
 print(dt)
