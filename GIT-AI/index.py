@@ -177,5 +177,25 @@
 
 
 
-xty = input('Enter your name:-')
-print(xty)
+# xty = input('Enter your name:-')
+# print(xty)
+
+
+# a = '10'
+
+# a = 'wasiq'
+# print(a)
+
+# b ='Hanan'
+# print(b)
+
+
+#list stores multiple item/values into a single variable,it's ordered,it's indexed, it allow duplicate vale, it's mutable(changeble)
+#index is an numerical location of an item/value in a particulat list, index start from 0
+lt=['wasiq',21,'hanan','Hamiz',True,'apple','wasiq']
+lt[1]='ok' #it updates existing value
+lt.append('Ibrahim') #it adds by value
+lt.insert(5,'Imaad') #it add new value at a particulat place and shift the existing value
+lt.remove('wasiq') #it removes by value
+lt.pop(3) #it removes by index
+print(lt)
