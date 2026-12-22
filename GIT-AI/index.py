@@ -221,14 +221,52 @@
 #dictionary stores multiple items into simgle variable, by the process of key-value pairs,it's ordered, it's mutable, it only allows duplicay in values not in keys
 
 
-dt={
-    "name":'wasiq',
-    'Roll-no':21,
-    "Adress":'SXR',
-    'fname':'wasiq'
-}
+# dt={
+#     "name":'wasiq',
+#     'Roll-no':21,
+#     "Adress":'SXR',
+#     'fname':'wasiq'
+# }
 
-# dt['name'] = 'waqas'
-dt['Pincode'] = 190001
-del dt['Roll-no']
-print(dt)
+# # dt['name'] = 'waqas'
+# dt['Pincode'] = 190001
+# del dt['Roll-no']
+# print(dt)
+
+
+# grade = input("Enter yoy grade")
+
+# if grade =='A':
+#     print('Pass')
+
+# else:
+#     print("Fail")
+    
+
+#indention means block of code
+#1indentation = 1tab = 4 spaces
+#input() gives us by defualt value str
+#Typecating mean converting one data type to another data type
+# x = int(input("Enter your age:-"))
+# if x>=18:
+#     print("You can vote")
+# else:
+#     print("You cannot vote")
+
+#10
+#11
+# n = int(input("Enter an number:-"))
+
+# if n % 2 == 0:
+#     print('Even number')
+# else:
+#     print("Odd number")
+    
+    
+    
+num = int(input("Enter an number:"))
+if num>0:
+    print('Positive number')
+else:
+    print("Negative")
+    
