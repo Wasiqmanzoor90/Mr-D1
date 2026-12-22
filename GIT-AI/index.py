@@ -190,12 +190,45 @@
 # print(b)
 
 
-#list stores multiple item/values into a single variable,it's ordered,it's indexed, it allow duplicate vale, it's mutable(changeble)
-#index is an numerical location of an item/value in a particulat list, index start from 0
-lt=['wasiq',21,'hanan','Hamiz',True,'apple','wasiq']
-lt[1]='ok' #it updates existing value
-lt.append('Ibrahim') #it adds by value
-lt.insert(5,'Imaad') #it add new value at a particulat place and shift the existing value
-lt.remove('wasiq') #it removes by value
-lt.pop(3) #it removes by index
-print(lt)
+# #list stores multiple item/values into a single variable,it's ordered,it's indexed, it allow duplicate vale, it's mutable(changeble)
+# #index is an numerical location of an item/value in a particulat list, index start from 0
+# lt=['wasiq',21,'hanan','Hamiz',True,'apple','wasiq']
+# lt[1]='ok' #it updates existing value
+# lt.append
+# ('Ibrahim') #it adds by value
+# lt.insert(5,'Imaad') #it add new value at a particulat place and shift the existing value
+# lt.remove('wasiq') #it removes by value
+# lt.pop(3) #it removes by index
+# print(lt)
+
+
+
+
+#Tuple stores multiple item in single variale,it's ordered,it's indexed,it allow duplicate value, it's im mutable(Un-changeble)
+# tp = ('wasiq','hello',12,78,True,'Khan','wasiq')
+# tp[0]='Rizwan'
+# print(tp)
+
+
+
+# #set stores multiple item in single variable, it's not odered, its not indexed, it doesnt allow duplicate value 
+# st ={'wasiq','Gazala','Khan',23,89,True}
+# st.add('Arbeena')
+# st.remove('Khan')
+# print(st)
+
+
+#dictionary stores multiple items into simgle variable, by the process of key-value pairs,it's ordered, it's mutable, it only allows duplicay in values not in keys
+
+
+dt={
+    "name":'wasiq',
+    'Roll-no':21,
+    "Adress":'SXR',
+    'fname':'wasiq'
+}
+
+# dt['name'] = 'waqas'
+dt['Pincode'] = 190001
+del dt['Roll-no']
+print(dt)

@@ -389,14 +389,45 @@
 
 
 
-dt={
-    1:{"Name":{"firstname":"Wasiq","Lastname":'Manzoor'},"Adress":{"Localadress":"SXR","Pincode":190001}},
-    2:{"Name":{"firstname":"Musaib","Lastname":'zahoor'},"Adress":{"Localadress":"SXR","Pincode":190002}},
-    3:{"Name":{"firstname":"Sahil","Lastname":"Mushtaq"},"Adress":{"Localadress":"SXR","Pincode":190003}}
+# dt={
+#     1:{"Name":{"firstname":"Wasiq","Lastname":'Manzoor'},"Adress":{"Localadress":"SXR","Pincode":190001}},
+#     2:{"Name":{"firstname":"Musaib","Lastname":'zahoor'},"Adress":{"Localadress":"SXR","Pincode":190002}},
+#     3:{"Name":{"firstname":"Sahil","Lastname":"Mushtaq"},"Adress":{"Localadress":"SXR","Pincode":190003}}
+# }
+
+
+# dt[1]['Name']['firstname']='hasik'
+# dt[4]= {"Name":{"firstname":"Ahil","Lastname":"Mushtaq"},"Adress":{"Localadress":"SXR","Pincode":190003}}
+
+# print(dt)
+
+
+# dt={
+#     1:{'Name':'wasiq','Roll-no':23},
+#     2:{'Name':"Maria",'Roll-no':21},
+#     3:{'Name':"Khan",'Roll-no':22}
+# }
+# dt[2]['Name']='Sahil'
+# dt[4]={'Name':'Baim','Roll-no':24}
+# del dt[1]['Roll-no']
+# print(dt)
+
+
+
+
+
+
+dt ={
+    
+    1:{'Name':{'firstName':"Wasiq",'Lastname':"Manzoor"},'Adress':{"city":'SXR','Pincode':190001}},
+    2:{'Name':{'firstName':"Sahil",'Lastname':"Bhat"},'Adress':{"city":'KPR','Pincode':190002}},
+    3:{'Name':{'firstName':"Umair",'Lastname':"Geer"},'Adress':{"city":'BLR','Pincode':120001}}
 }
 
+# print(dt)
+# print(dt[1]['Name']['firstName'])
+# print(dt[3]['Adress']['Pincode'])
 
-dt[1]['Name']['firstname']='hasik'
-dt[4]= {"Name":{"firstname":"Ahil","Lastname":"Mushtaq"},"Adress":{"Localadress":"SXR","Pincode":190003}}
+dt[1]['Adress']['Pincode'] = 192121
 
 print(dt)
