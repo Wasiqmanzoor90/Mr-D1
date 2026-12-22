@@ -428,6 +428,47 @@ dt ={
 # print(dt[1]['Name']['firstName'])
 # print(dt[3]['Adress']['Pincode'])
 
-dt[1]['Adress']['Pincode'] = 192121
+# dt[1]['Ad
+#       ress']['Pincode'] = 192121
 
-print(dt)
+# print(dt)
+
+
+
+
+# grade = input("Enter yoy grade")
+
+# if grade =='A':
+#     print('Pass')
+
+# else:
+#     print("Fail")
+    
+
+#indention means block of code
+#1indentation = 1tab = 4 spaces
+#input() gives us by defualt value str
+#Typecating mean converting one data type to another data type
+# x = int(input("Enter your age:-"))
+# if x>=18:
+#     print("You can vote")
+# else:
+#     print("You cannot vote")
+
+#10
+#11
+# n = int(input("Enter an number:-"))
+
+# if n % 2 == 0:
+#     print('Even number')
+# else:
+#     print("Odd number")
+    
+    
+    
+num = int(input("Enter an number:"))
+if num>0:
+    print('Positive number')
+else:
+    print("Negative")
+    
