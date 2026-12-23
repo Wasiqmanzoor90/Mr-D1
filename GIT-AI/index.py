@@ -234,3 +234,22 @@
 # print(dt)
 
 
+
+
+
+lt =['wasiq','hello',23,True,'ok',56.90,'Emaan','Gazala','Khan']
+
+# print(lt[1:10])
+# print(lt[1:10:3])
+# print(lt[-2])
+# print(lt[0:-1])
+# print(lt[0:])
+# print(lt[:4])
+# print(lt[::2])
+# print(lt[::-1])
+# print(lt[::-2])
+
+
+
+
+
