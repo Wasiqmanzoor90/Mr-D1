@@ -429,6 +429,7 @@ dt ={
 # print(dt[3]['Adress']['Pincode'])
 
 # dt[1]['Ad
+
 #       ress']['Pincode'] = 192121
 
 # print(dt)
@@ -466,9 +467,79 @@ dt ={
     
     
     
-num = int(input("Enter an number:"))
-if num>0:
-    print('Positive number')
-else:
-    print("Negative")
+# num = int(input("Enter an number:"))
+# if num>0:
+#     print('Positive number')
+# else:
+#     print("Negative")
     
+    
+    
+    
+    
+#A
+# grade = input('Enter your grade:-')
+
+# if grade =='A':
+#     print("Pass")
+# else:
+#     print("Fail")
+
+#20
+# Age =int( input("Enter your age:-"))
+
+# if Age>18:
+#     print("You can vote")
+# else:
+#     print("You cannot vote")
+
+
+
+# n = int(input("Enter an number:-"))
+# if n%2==0:
+#     print("Even number")
+# else:
+#     print('odd number')
+
+
+
+# grade = input("Enter you grade:-")
+
+# if grade == 'A':
+#     print('Topper')
+# elif grade == 'B':
+#     print("Good")
+# elif grade =='C':
+#     print('Average')
+# else:
+#     print('Fail')
+
+
+#AND means both of the conditions should be true
+#OR means atleast one condition should be true
+
+# x = int(input("Enter an number:-"))
+# if x>0:
+#     print('Positive number')
+# elif x ==0:
+#     print('You entered zero')
+# else:
+#     print('Negative number')
+
+
+
+b_age = int(input('Enter Boys age:-'))
+g_age = int(input('Enter Girls age:-'))
+
+
+# if b_age>21 and g_age>18:
+#     print("You can enter to restaurant")
+# else:
+#     print('You cannot')
+    
+    
+
+if b_age>21 or g_age>18:
+    print("You can enter to restaurant")
+else:
+    print('You cannot')
