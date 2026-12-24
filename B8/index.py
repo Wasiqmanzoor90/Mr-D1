@@ -528,18 +528,66 @@ dt ={
 
 
 
-b_age = int(input('Enter Boys age:-'))
-g_age = int(input('Enter Girls age:-'))
+# b_age = int(input('Enter Boys age:-'))
+# g_age = int(input('Enter Girls age:-'))
 
 
-# if b_age>21 and g_age>18:
+# # if b_age>21 and g_age>18:
+# #     print("You can enter to restaurant")
+# # else:
+# #     print('You cannot')
+    
+    
+
+# if b_age>21 or g_age>18:
 #     print("You can enter to restaurant")
 # else:
 #     print('You cannot')
     
-    
 
-if b_age>21 or g_age>18:
-    print("You can enter to restaurant")
+#10.0
+#10.90
+
+#int--float safe
+#float --int data loss
+
+# n1 = float(input("Enter an number:-"))
+# op = input("Enter an operator(+,-,*,/)")
+# n2 = float(input("Enter an number:-"))
+
+
+# if op == '+':
+#     print(n1+n2)
+# elif op == '-':
+#     print(n1-n2)
+# elif op == '*':
+#     print(n1*n2)
+# elif op == '/':
+#     print(n1/n2)
+# else:
+#     print('Invalid operator')
+
+
+
+# a = int(input("Enter an number:-"))
+# b = int(input("Enter an number:-"))
+# c = int(input("Enter an number:-"))
+
+
+# if a>=b and a>=c:
+#     print(a,'is greater')
+# elif b>=a and b>=c:
+#     print(b, 'is greater')
+# else:
+#     print(c,'is graeter')
+
+# print('1'.isalpha())
+
+
+ch = input('Enter an character:-')
+if ch in 'aeiouAEIOU':
+    print('Vowel')
+elif ch.isalpha():
+    print('consonant')
 else:
-    print('You cannot')
+    print('Not an Alphabel')

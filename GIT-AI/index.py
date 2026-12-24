@@ -237,7 +237,7 @@
 
 
 
-lt =['wasiq','hello',23,True,'ok',56.90,'Emaan','Gazala','Khan']
+# lt =['wasiq','hello',23,True,'ok',56.90,'Emaan','Gazala','Khan']
 
 # print(lt[1:10])
 # print(lt[1:10:3])
@@ -253,3 +253,39 @@ lt =['wasiq','hello',23,True,'ok',56.90,'Emaan','Gazala','Khan']
 
 
 
+
+
+#nested list
+# lt =[['Emaan','Khan',12,56,True],['Ubaid','Malik',False,91]]
+# lt[0][0]='Imaad'
+# lt[1].append('wasiq') #gere we add value
+# lt[1].insert(1,'Rizwan')
+# del lt[0][3]
+# lt[0].pop(1)
+# print(lt[0][0])
+# print(lt)
+
+
+
+
+
+lt=[[['wasiq','abdul',34,89],[True,'khan','umaid']],[['Hamiz',78,90],[False,23,78]],[['Khan',89,11],['junaid','malik','gazala']]]
+
+
+lt[2][1][1] = 'wani'
+lt[0][0].append('Madeeha')
+lt[0][0].insert(1,'Huda')
+
+del lt[0][0][2]
+print(lt)
+
+
+# print(lt[2][0][0])
+# # print(lt[0][0][1])
+# print(lt[1][0][0])
+# print(lt[2][1][2])
+# print(lt[0][1][2])
+# print(lt[2][1][0])
+# print(lt[0][0][3])
+# print(lt[1][1][0])
+# print(lt[2][1][1])
