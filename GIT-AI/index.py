@@ -269,23 +269,57 @@
 
 
 
-lt=[[['wasiq','abdul',34,89],[True,'khan','umaid']],[['Hamiz',78,90],[False,23,78]],[['Khan',89,11],['junaid','malik','gazala']]]
+# lt=[[['wasiq','abdul',34,89],[True,'khan','umaid']],[['Hamiz',78,90],[False,23,78]],[['Khan',89,11],['junaid','malik','gazala']]]
 
 
-lt[2][1][1] = 'wani'
-lt[0][0].append('Madeeha')
-lt[0][0].insert(1,'Huda')
+# lt[2][1][1] = 'wani'
+# lt[0][0].append('Madeeha')
+# lt[0][0].insert(1,'Huda')
 
-del lt[0][0][2]
-print(lt)
+# del lt[0][0][2]
+# print(lt)
 
 
-# print(lt[2][0][0])
-# # print(lt[0][0][1])
-# print(lt[1][0][0])
-# print(lt[2][1][2])
-# print(lt[0][1][2])
-# print(lt[2][1][0])
-# print(lt[0][0][3])
-# print(lt[1][1][0])
-# print(lt[2][1][1])
+
+
+
+# # print(lt[2][0][0])
+# # # print(lt[0][0][1])
+# # print(lt[1][0][0])
+# # print(lt[2][1][2])
+# # print(lt[0][1][2])
+# # print(lt[2][1][0])
+# # print(lt[0][0][3])
+# # print(lt[1][1][0])
+# # print(lt[2][1][1])
+
+
+
+
+
+# dt={
+#     1:{'Name':'Wasiq','Roll-no':21,'Pin-code':190001},
+#     2:{'Name':'Umer','Roll-no':22,'Pin-code':190002},
+#     3:{'Name':'Hamiz','Roll-no':23,'Pin-code':192121}
+# }
+
+
+# dt[1]['Name']='Madeeha' #update
+# dt[1]['Day'] = 'Friday'
+# dt[4]={'Name':"Imaad","Roll-no":24,'Pin-code':190101} #add
+# del dt[1]['Name']
+# print(dt[1]['Pin-code'])
+# print(dt)
+
+
+
+
+
+dt={
+    1:{'Name':{'FirstName':'Sheikh','LastName':"Wasiq"},'Adress':{'Street':'SXR','Pin-code':190001,'District':'Srinagar'}},
+    2:{'Name':{'FirstName':'Mir','LastName':"Madeeha"},'Adress':{'Street':'PMP','Pin-code':192121,'District':'Pulwama'}},
+    3:{'Name':{'FirstName':'Emman','LastName':"Khan"},'Adress':{'Street':'SXR','Pin-code':190003,'District':'Kupwara'}}
+}
+dt[1]['Name']['LastName'] = 'Hazim'
+print(dt[1]['Adress']['District'])
+print(dt[1])
