@@ -584,10 +584,44 @@ dt ={
 # print('1'.isalpha())
 
 
-ch = input('Enter an character:-')
-if ch in 'aeiouAEIOU':
-    print('Vowel')
-elif ch.isalpha():
-    print('consonant')
-else:
-    print('Not an Alphabel')
+# ch = input('Enter an character:-')
+# if ch in 'aeiouAEIOU':
+#     print('Vowel')
+# elif ch.isalpha():
+#     print('consonant')
+# else:
+#     print('Not an Alphabel')
+    
+    
+
+
+
+
+
+# print('My name is wasiq')
+
+
+
+#Loop is a program that runs multiple times untill it met specific consition or we can say until condition becomes true
+#i in an temperory variable
+#i have an dedult value of 0
+#i = i+1 =1
+#i = 1 = I+1
+#i +1 = 3
+#i+1 = 4
+#......i=8
+#i = i+1 = 9
+#i = i+1 = 10
+# for i in range(10):
+#     print(i) #1,2,3,4,...8,9
+
+
+#i = 0
+#i+1 = 1
+# for i in range(10):
+#     print("My name is wasiq")
+
+
+
+for i in range(0,20,2):
+    print(i)
