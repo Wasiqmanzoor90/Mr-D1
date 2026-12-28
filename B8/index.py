@@ -623,5 +623,49 @@ dt ={
 
 
 
-for i in range(0,20,2):
-    print(i)
+# for i in range(0,20,2):
+#     print(i)
+    
+
+#break stops the current number of iteration
+# for i in range(10):
+#     if i == 4:
+#         break
+#     print(i)
+    
+#continue it skips the current iteration
+# for i in range(10):
+#     if i == 4:
+#         continue
+#     print(i)
+
+
+# tab= int(input("Enter an number:-"))
+# for i in range(1,11):
+#     #res = 3x1
+#     #res = 3x2
+#     #res = 3x3
+#     #res = 3X4
+#     res = tab*i
+#     print(tab,'x',i,'=',res)
+   
+   
+   
+# lt = ['wasiq','umair',45,67,True,'khan','abid']
+
+# for l in lt:
+#     if l == 'khan':
+#         break
+#     print(l)
+
+
+
+st={
+    "name":"wasiq",
+    "roll-no":21,
+    'class':'2nd'
+}
+
+for dt,v in st.items():
+    print(dt,v)
+
