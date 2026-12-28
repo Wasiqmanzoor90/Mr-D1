@@ -315,11 +315,53 @@
 
 
 
-dt={
-    1:{'Name':{'FirstName':'Sheikh','LastName':"Wasiq"},'Adress':{'Street':'SXR','Pin-code':190001,'District':'Srinagar'}},
-    2:{'Name':{'FirstName':'Mir','LastName':"Madeeha"},'Adress':{'Street':'PMP','Pin-code':192121,'District':'Pulwama'}},
-    3:{'Name':{'FirstName':'Emman','LastName':"Khan"},'Adress':{'Street':'SXR','Pin-code':190003,'District':'Kupwara'}}
-}
-dt[1]['Name']['LastName'] = 'Hazim'
-print(dt[1]['Adress']['District'])
-print(dt[1])
+
+
+# dt={
+#     1:{'Name':{'FirstName':'Sheikh','LastName':"Wasiq"},'Adress':{'Street':'SXR','Pin-code':190001,'District':'Srinagar'}},
+#     2:{'Name':{'FirstName':'Mir','LastName':"Madeeha"},'Adress':{'Street':'PMP','Pin-code':192121,'District':'Pulwama'}},
+#     3:{'Name':{'FirstName':'Emman','LastName':"Khan"},'Adress':{'Street':'SXR','Pin-code':190003,'District':'Kupwara'}}
+# }
+# dt[1]['Name']['LastName'] = 'Hazim'
+# print(dt[1]['Adress']['District'])
+# print(dt[1])
+
+
+
+
+
+
+
+
+# a = input('Enter your name:-')
+# print(a)
+
+
+
+#In Python, indentation refers to the spaces at the beginning of a code line used to define code blocks. 
+#1 indentatop = 1 TAB
+#1 TAB = 4 Spaces
+#input gives by default value of string 
+#Type-casting means converting one data into an another data type
+
+# n = int(input("Enter your age:-"))
+# print(type(n))
+# if n>18:
+#     print("Elgible")
+# else:
+#     print('Not elgible')
+    
+    
+# grade = input("Enter you Grade:-")
+# if grade == 'A':
+#     print("Pass")
+# else:
+#     print('Fail')
+
+
+x = int(input("Enter any number:-"))
+
+if x % 2 ==0:
+    print('Even number')
+else:
+    print('odd number')
