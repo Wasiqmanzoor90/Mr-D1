@@ -359,9 +359,67 @@
 #     print('Fail')
 
 
-x = int(input("Enter any number:-"))
+# x = int(input("Enter any number:-"))
 
-if x % 2 ==0:
-    print('Even number')
+# if x % 2 ==0:
+#     print('Even number')
+# else:
+#     print('odd number')
+
+
+
+# grade = input("Enter you Grade:-")
+# if grade == 'A':
+#     print("Pass")
+# else:
+#     print('Fail')
+
+
+#elif means where we have to check multiple condition
+
+# grade = input("Enter an grade:-")
+
+# if grade =='A':
+#     print('Topper')
+# elif grade == 'B':
+#     print("Good")
+# elif grade =='C':
+#     print('Pass')
+# else:
+#     print('fail')
+
+
+
+# x = int(input("Enter an number:-"))
+# if x>0:
+#     print('Positive number')
+# elif x==0:
+#     print('You entered zero')
+# else:
+#     print('Negative number')
+
+
+#Logical operator
+#AND-- both the condition should be true
+#OR -- least one condition should be true
+
+
+# b_age = int(input("Enter your age:-"))
+# g_age = int(input('Enter your age'))
+ 
+# if b_age>21 and g_age >18:
+#     print("You can enter to restaurant")
+# else:
+#     print("You cannot enter to restaurant")
+    
+    
+    
+#OR at least one condition should be true
+b_age = int(input("Enter boys  age:-"))
+g_age = int(input('Enter girl age:-'))
+ 
+if b_age>21 or g_age >18:
+    print("You can enter to restaurant")
 else:
-    print('odd number')
+    print("You cannot enter to restaurant")
+    
