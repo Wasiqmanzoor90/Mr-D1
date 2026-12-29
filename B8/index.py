@@ -660,12 +660,72 @@ dt ={
 
 
 
-st={
-    "name":"wasiq",
-    "roll-no":21,
-    'class':'2nd'
-}
+# st={
+#     "name":"wasiq",
+#     "roll-no":21,
+#     'class':'2nd'
+# }
 
-for dt,v in st.items():
-    print(dt,v)
+# for dt,v in st.items():
+#     print(dt,v)
 
+
+
+
+# for i in range(10):
+#     if i>6:
+#         break
+#     print(i)
+
+
+
+# for i in range(10):
+#     if i<6:
+#         continue
+#     print(i)
+
+
+
+
+
+
+# lt = ['wasiq','23','89','11','Madeha','khan','umer']
+
+# flag = 0
+# x = input("Enter your item to check:-")
+
+# for z in lt:
+#     if x ==z:
+#         flag =1
+        
+# if flag ==1:
+#     print(x,'is in list')
+# else:
+#     print(x,'is not in the list')
+
+
+#hello
+#mom
+word = input("Enter your word:-")
+
+rev = ''
+
+for ch in word:
+    #'' = h+ '' = h
+    #h = e +h = eh
+    #eh = l+eh = leh
+    #leh = l+leh = lleh
+    #lleh = o + lleh = olleh
+    
+    #'' = m +'' = m
+    #m = o + m = om
+    #om = m + om = mom
+    #rev = mom
+    rev = ch +rev
+    
+    #hello = olleh
+    #mom ==mom
+if word == rev:
+    print('Palindrome')
+else:
+    print('Its not palindrome')

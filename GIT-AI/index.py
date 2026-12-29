@@ -422,4 +422,4 @@ if b_age>21 or g_age >18:
     print("You can enter to restaurant")
 else:
     print("You cannot enter to restaurant")
-    
+
