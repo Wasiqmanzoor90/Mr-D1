@@ -706,26 +706,51 @@ dt ={
 
 #hello
 #mom
-word = input("Enter your word:-")
+# word = input("Enter your word:-")
 
-rev = ''
+# rev = ''
 
-for ch in word:
-    #'' = h+ '' = h
-    #h = e +h = eh
-    #eh = l+eh = leh
-    #leh = l+leh = lleh
-    #lleh = o + lleh = olleh
+# for ch in word:
+#     #'' = h+ '' = h
+#     #h = e +h = eh
+#     #eh = l+eh = leh
+#     #leh = l+leh = lleh
+#     #lleh = o + lleh = olleh
     
-    #'' = m +'' = m
-    #m = o + m = om
-    #om = m + om = mom
-    #rev = mom
-    rev = ch +rev
+#     #'' = m +'' = m
+#     #m = o + m = om
+#     #om = m + om = mom
+#     #rev = mom
+#     rev = ch +rev
     
-    #hello = olleh
-    #mom ==mom
-if word == rev:
-    print('Palindrome')
+#     #hello = olleh
+#     #mom ==mom
+# if word == rev:
+#     print('Palindrome')
+# else:
+#     print('Its not palindrome')
+
+#5
+#6
+#3
+#4
+x = int(input("Enter an number:-"))
+if x<=1:
+    print('Not prime')
+
 else:
-    print('Its not palindrome')
+    #i+1
+    #i+1
+    for i in range(2,x):
+        #5 /2
+        #5/3
+        #5/4
+        
+        #6/2
+        #3/2
+        #4/2 = 
+        if x%i==0:
+            print("Not prime")
+            break
+    else:
+        print("Prime number")
