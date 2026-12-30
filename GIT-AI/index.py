@@ -415,11 +415,59 @@
     
     
 #OR at least one condition should be true
-b_age = int(input("Enter boys  age:-"))
-g_age = int(input('Enter girl age:-'))
+# b_age = int(input("Enter boys  age:-"))
+# g_age = int(input('Enter girl age:-'))
  
-if b_age>21 or g_age >18:
-    print("You can enter to restaurant")
-else:
-    print("You cannot enter to restaurant")
+# if b_age>21 or g_age >18:
+#     print("You can enter to restaurant")
+# else:
+#     print("You cannot enter to restaurant")
 
+
+
+
+#greatest of three
+# x = int(input('Enter an ist number:-'))
+# y = int(input('Enter an second number:-'))
+# z = int(input('Enter an third number:-'))
+
+# if x>y and x>z:
+#     print(x,'is the greatest')
+# elif y>x and y>z:
+#     print(y,'is greatest')
+# else:
+#     print(z,'is the greatest')
+
+
+
+# a = 'wasiq'
+# print(a.isalpha())
+# print(type(a))
+
+
+# x = input("Enter an aplhabet:-")
+# if x in 'aeiouAEIOU':
+#     print('Vowels')
+# elif x.isalpha():
+#     print('consonant')
+# else:
+#     print('Yo have not entrerd an alphabet')
+
+
+#'12.45'  12 float to int data loss
+#12   12.0 int to float
+
+n1 = float(input("Enter an ist number:-"))
+op = input("Enter an operator(+,-,*,/):-")
+n2 = float(input("Enter an second number:-"))
+
+if op =='+':
+    print(n1+n2)
+elif op =='-':
+    print(n1-n2)
+elif op =='*':
+    print(n1*n2)
+elif op=='/':
+    print(n1/n2)
+else:
+    print("Invalid operator")
