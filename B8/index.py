@@ -730,27 +730,74 @@ dt ={
 # else:
 #     print('Its not palindrome')
 
+
+
 #5
 #6
 #3
 #4
-x = int(input("Enter an number:-"))
-if x<=1:
-    print('Not prime')
+# x = int(input("Enter an number:-"))
+# if x<=1:
+#     print('Not prime')
 
-else:
-    #i+1
-    #i+1
-    for i in range(2,x):
-        #5 /2
-        #5/3
-        #5/4
+# else:
+#     #i+1
+#     #i+1
+#     for i in range(2,x):
+#         #5 /2
+#         #5/3
+#         #5/4
         
-        #6/2
-        #3/2
-        #4/2 = 
-        if x%i==0:
-            print("Not prime")
-            break
+#         #6/2
+#         #3/2
+#         #4/2 = 
+#         if x%i==0:
+#             print("Not prime")
+#             break
+#     else:
+#         print("Prime number")
+
+
+# while True:
+#     n = int(input("Enter an number:-"))
+#     if n%2==0:
+#         print('Even number')
+#     else:
+#         print('odd number')
+    
+#     ch = input("Enter yes to repeat:-")
+#     if ch!='yes':
+#         print('You are done')
+#         break
+
+
+
+# 1. for Loops
+
+# A for loop iterates over a sequence (like a list, tuple, dictionary, set, or string) or a range of numbers. Use it when you know how many times you want to loop or have a specific collection to process.
+
+
+# 2. while Loops
+
+# A while loop repeats a block of code as long as a specific condition remains True. Use it when you don't know beforehand how many iterations you will need
+    
+while True:
+    x = int(input("Enter an number:-"))
+    if x<=1:
+        print('Not prime')
+
     else:
-        print("Prime number")
+        for i in range(2,x):
+
+            if x%i==0:
+                print("Not prime")
+                break
+        else:
+            print("Prime number")
+
+    op = input('Enter yes to repeat')
+    if op!='yes':
+        print("You are done")
+        break
+    
+    
