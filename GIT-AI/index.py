@@ -457,17 +457,79 @@
 #'12.45'  12 float to int data loss
 #12   12.0 int to float
 
-n1 = float(input("Enter an ist number:-"))
-op = input("Enter an operator(+,-,*,/):-")
-n2 = float(input("Enter an second number:-"))
+# n1 = float(input("Enter an ist number:-"))
+# op = input("Enter an operator(+,-,*,/):-")
+# n2 = float(input("Enter an second number:-"))
 
-if op =='+':
-    print(n1+n2)
-elif op =='-':
-    print(n1-n2)
-elif op =='*':
-    print(n1*n2)
-elif op=='/':
-    print(n1/n2)
-else:
-    print("Invalid operator")
+# if op =='+':
+#     print(n1+n2)
+# elif op =='-':
+#     print(n1-n2)
+# elif op =='*':
+#     print(n1*n2)
+# elif op=='/':
+#     print(n1/n2)
+# else:
+#     print("Invalid operator")
+
+
+# print('My name is wasiq')
+
+
+#loop is a concept in python that runs multiple times unitill it met specific or we can say condition become true
+#I is a valariable that stores temporary value 
+#i have an default value 0
+
+
+#i = i+1
+# = 1+1
+#i = 2+1
+#i = 8 +1
+#i 9+1 = 10
+
+# for i in range(10):
+#     #0
+#     #1
+#     #2
+#     #3......8,9
+#     print(i)
+    
+    
+    
+# for i in range(2,10,2):
+#     print(i)
+
+
+
+# for i in range(10):
+#     print('My name is wasiq')
+
+
+
+
+
+# for i in range(100000000000000000):
+#     print(i)
+
+
+# for i in range(0,20,2):
+#     print(i)
+
+
+# for i in range(1,20,2):
+#     print(i)
+
+
+tab = int(input("Enter an number:-"))
+#i = i+1 =2
+#i = 2+1 = 3
+# 3+1
+for i in range(1,11):
+        
+       
+        #2 x1 =2
+        #2 x 2 = 4
+        #2 x3 = 6
+        #2 x 4 = 8
+    res = tab*i
+    print(tab,'X',i,'=',res)
