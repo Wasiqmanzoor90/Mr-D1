@@ -781,23 +781,81 @@ dt ={
 
 # A while loop repeats a block of code as long as a specific condition remains True. Use it when you don't know beforehand how many iterations you will need
     
-while True:
-    x = int(input("Enter an number:-"))
-    if x<=1:
-        print('Not prime')
+# while True:
+#     x = int(input("Enter an number:-"))
+#     if x<=1:
+#         print('Not prime')
 
-    else:
-        for i in range(2,x):
+#     else:
+#         for i in range(2,x):
 
-            if x%i==0:
-                print("Not prime")
-                break
-        else:
-            print("Prime number")
+#             if x%i==0:
+#                 print("Not prime")
+#                 break
+#         else:
+#             print("Prime number")
 
-    op = input('Enter yes to repeat')
-    if op!='yes':
-        print("You are done")
-        break
+#     op = input('Enter yes to repeat')
+#     if op!='yes':
+#         print("You are done")
+#         break
     
     
+
+
+
+
+
+
+
+
+# Exception handling in Python uses try, except, else, and finally blocks to catch and manage runtime errors without crashing your program.
+
+
+
+
+# try:
+#     a = int(input('Enter an number:-'))
+#     b = int(input('Enter an number:-'))
+#     print(a/b)
+# except ZeroDivisionError as e:
+#     print(e)
+
+
+# try:   
+#     a = int(input('Enter an nuumber:-'))
+#     print(a)
+# except ValueError as v:
+#     print(v)
+
+
+# try:
+#     a = '21'+2
+#     print(a)
+# except TypeError as t:
+#     print(t)
+
+# try:
+#     print(a)
+# except NameError as n:
+#     print(n)
+    
+    
+# try:
+#     lt= ['wasiq',12,45]
+#     print(lt[4])
+# except IndexError as i:
+#     print(i)
+
+
+
+
+# try:
+#     a = 'wasi'
+#     a.append('q')
+#     print(a)
+# except AttributeError as a:
+#     print(a)
+
+
+
