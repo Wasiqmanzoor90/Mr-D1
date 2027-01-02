@@ -520,16 +520,94 @@
 #     print(i)
 
 
-tab = int(input("Enter an number:-"))
-#i = i+1 =2
-#i = 2+1 = 3
-# 3+1
-for i in range(1,11):
+# tab = int(input("Enter an number:-"))
+# #i = i+1 =2
+# #i = 2+1 = 3
+# # 3+1
+# for i in range(1,11):
         
        
-        #2 x1 =2
-        #2 x 2 = 4
-        #2 x3 = 6
-        #2 x 4 = 8
-    res = tab*i
-    print(tab,'X',i,'=',res)
+#         #2 x1 =2
+#         #2 x 2 = 4
+#         #2 x3 = 6
+#         #2 x 4 = 8
+#     res = tab*i
+#     print(tab,'X',i,'=',res)
+
+
+
+# lt = ['wasiq','Gazala','Khan',23,89,True,'Abid','hanan',45,89]
+# for l in lt:
+#     print(l)
+
+#continue
+#break:- stops the iteration
+
+# for i in range(10):
+#     if i ==5:
+#         break
+#     print(i)
+
+
+
+
+#continue skips the current iteration
+# for i in range(10):
+#     if i ==5:
+#         continue
+#     print(i)
+
+
+
+# lt = ['wasiq','Gazala','Khan',23,89,True,'Abid','hanan',45,89]
+# for l in lt:
+#     if l =='Abid':
+#         break
+#     print(l)
+    
+    
+    
+# lt = ['wasiq','Gazala','Khan',23,89,True,'Abid','hanan',45,89]
+# for l in lt:
+#     if l =='Abid':
+#         continue
+#     print(l)
+
+
+
+# d={
+#     'Name':"Kevin",
+#     "Class":'ist',
+#     "roll-no":21
+# }
+
+# for i,k in d.items():
+#     print(i,k)
+
+
+
+# a = 'wasiq'
+# for n in a:
+#     print(n)
+
+#string is indexed but imutable
+# a = 'wasiq'
+# a[0] = 'h'
+# print(a)
+
+
+
+lt = ['wasiq','Gazala','Khan','23','89','True','Abid','hanan','45','89']
+
+flag = 0
+#emaad
+#89
+x = input("Enter your item to check:-")
+
+for z in lt:
+    if x ==z:
+        flag=1 
+if flag ==1:
+    print(x,'is in the list')
+else:
+    print(x,'is not in the list')
